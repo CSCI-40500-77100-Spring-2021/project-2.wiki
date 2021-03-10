@@ -5,9 +5,9 @@ Aleksander uses many platforms online for his labs and research projects to cond
 ## Scenario 1
 Aleksander plans on taking BIOL 425 Computational Molecular Biology next semester and wants to start preparing for the class early.
 ### User Stories
-1.
-1.
-1.
+1. As a current student, Aleksander wants to find out which professor will provide him with the best experience for BIOL 425 with the professor rating system provided. 
+2. As a current student, Aleksander wants to connect with other students who are taking and/or already taken the class to form study groups and share details on ways to best prepare for exams/quizzes. 
+3. As a current student, Aleksander wants to get the tools/materials he needs for his labs at a cheap or free price using the resource feature cUNITY has. 
 
 ## Scenario 2
 Aleksander is a first generation college student in his family, and needs as much help as he can get with the process of applying to medical school.
