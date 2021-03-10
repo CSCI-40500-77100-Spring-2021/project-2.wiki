@@ -4,17 +4,17 @@
 ##   Scenario 1
 Kailey wants to learn about the job prospects a school will offer her after graduation.
 ### User Stories
-1.
-1.
-1.
+1. As an incoming student, Kailey wants to learn more about which nursing career specialty is in high demand so that she can draw out her path explicitly 
+2. As an incoming student, Kailey wants to be able to see the deadlines for various scholarships, and updates for internships
+3. As an incoming student, Kailey wants to know which college/university most likely to have its students working in the industry 
 
 
 ##   Scenario 2
 Kailey needs to qualify for scholarships in order to be able to attend a university in New York, she wants to find out about a school's scholarship programs in order to know what options she has.
 ### User Stories
-1.
-1.
-1.
+1. As an incoming student, Kailey wants to know where the closest public services (hospital, police station, banks, etc) located, so she can visit in case of danger
+2. As an incoming student, Kailey wants to know alternative routes from school to home in case of incidents happen so that she won't be late for class and vice versa
+3. As an incoming student, Kailey wants to know which places sell affordable food, offer student discounts, and their open and closing time
 
 
          
