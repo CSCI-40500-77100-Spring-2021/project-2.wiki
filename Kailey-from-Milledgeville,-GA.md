@@ -10,7 +10,7 @@
 3. As an incoming student, Kailey wants to know which college/university most likely to have its students working in the industry 
 
 
-##   Scenario 2
+##   Scenario 2: Researching on school's surrounding
 Kailey is an incoming student from Milledgeville, GA. She has decided that a handy summary of information on the college/university’s surrounding in NYC would be extremely helpful when she moves there. 
 Therefore, she decides to use cUNITY to achieve this goal. The website allows her to detect where the closest public services (hospital, police station, banks, etc) are located for the school she selects. In terms of transportation, she is able to view the recommended, alternative routes if incidents happen and which station she should be aware of. More than that, as Kailey aims to save as much money as she can while living by herself in NYC, a list of places that sell affordable food and offer student discounts, together with their opening and closing time being included on cUNITY has become a wonderful resource for her own convenience. 
 
