@@ -11,7 +11,9 @@
 
 
 ##   Scenario 2
-Kailey is nervous about moving to NYC and wants to find out more about the schools, and their surroundings would be like
+Kailey is an incoming student from Milledgeville, GA. She has decided that a handy summary of information on the college/university’s surrounding in NYC would be extremely helpful when she moves there. 
+Therefore, she decides to use cUNITY to achieve this goal. The website allows her to detect where the closest public services (hospital, police station, banks, etc) are located for the school she selects. In terms of transportation, she is able to view the recommended, alternative routes if incidents happen and which station she should be aware of. More than that, as Kailey aims to save as much money as she can while living by herself in NYC, a list of places that sell affordable food and offer student discounts, together with their opening and closing time being included on cUNITY has become a wonderful resource for her own convenience. 
+
 ### User Stories
 1. As an incoming student, Kailey wants to know where the closest public services (hospital, police station, banks, etc) located, so she can visit in case of danger
 2. As an incoming student, Kailey wants to know alternative routes from school to home in case of incidents happen so that she won't be late for class and vice versa
