@@ -1,5 +1,8 @@
 # Microservice to allow user to perform CRUD (Create, Retrieve, Update, Delete) Operations on a Forum Post that they create through cUNITY.
 Microservice is designed using Python Flask for the implementation and API, and uses SQLite from the SQLAlchemy library to maintain the database of user posts. 
+
+<img src='walkthrough.gif' title='Video Walkthrough' width='' alt='Diagram' />
+
 # REST API Documentation
 ### endpoints 
 #### /posts
