@@ -46,3 +46,5 @@ Data from this microservice is not maintained to be consistent by another databa
 
 # Calling the microservice
 Our application calls the microservice synchronously in order to show the information from the database. By making synchronous calls, the user is not left with other options to make different calls. 
+
+The Query Service REST API link is: https://cunityapi.herokuapp.com/ To communicate using curl, type curl -v  https://cunityapi.herokuapp.com/
